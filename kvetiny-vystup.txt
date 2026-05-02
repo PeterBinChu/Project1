@@ -1,0 +1,13 @@
+Fialka 1	Popis fialky - je fialová a hezká	3	2021-05-12	2021-01-01
+Vánoční hvězda bez poznámky		4	2021-05-10	2021-04-01
+Monstera	Stojí u okna v obýváku	5	2026-03-10	2024-06-01
+Tulipán na prodej 1	Na prodej	14	2026-05-03	2026-05-03
+Tulipán na prodej 2	Na prodej	14	2026-05-03	2026-05-03
+Tulipán na prodej 3	Na prodej	14	2026-05-03	2026-05-03
+Tulipán na prodej 4	Na prodej	14	2026-05-03	2026-05-03
+Tulipán na prodej 5	Na prodej	14	2026-05-03	2026-05-03
+Tulipán na prodej 6	Na prodej	14	2026-05-03	2026-05-03
+Tulipán na prodej 7	Na prodej	14	2026-05-03	2026-05-03
+Tulipán na prodej 8	Na prodej	14	2026-05-03	2026-05-03
+Tulipán na prodej 9	Na prodej	14	2026-05-03	2026-05-03
+Tulipán na prodej 10	Na prodej	14	2026-05-03	2026-05-03
